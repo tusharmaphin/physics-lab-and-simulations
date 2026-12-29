@@ -47,5 +47,5 @@ python templates/curve_fit_with_residuals.py
 
 This repository intentionally excludes:
 - Quick throwaway syntax tests and casual experiments (kept in a separate scratchpad repository)
-- Textbook-specific chapter notes and numbered exercises (kept in the *Computational Physics by Mark Newman* repository)
+- Textbook-specific chapter notes and numbered exercises (kept in the *Computational Physics* repository)
 - Full-scale standalone ML and research repositories
